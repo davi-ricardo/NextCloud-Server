@@ -1,0 +1,12 @@
+.git
+.gitignore
+.github
+.vscode
+.env
+*.log
+node_modules
+.DS_Store
+Thumbs.db
+server/.git
+server/.github
+server/node_modules
